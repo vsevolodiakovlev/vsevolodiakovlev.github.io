@@ -56,11 +56,12 @@ specializing in applied economics.
 
 My current projects explore:
 
-* transport economics
+* economic impacts of transport decarbonisation 
+* EV adoption 
+* commuting patterns
 * labour market mismatch
 * gender disparities
-* two-sided matching
-* applications of machine learning in economics
+* applications of machine learning
 :::
 
 ### Research
